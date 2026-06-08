@@ -1,0 +1,417 @@
+/* ==========================================================================
+   Estilos Base de la Aplicación (Diseño Oscuro)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header y Menú de Navegación */
+header {
+    background-color: #1e1e1e;
+    border-bottom: 1px solid #2d2d2d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+}
+
+.logo i {
+    color: #ff2d55;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 0.5rem;
+}
+
+nav ul li a {
+    color: #b3b3b3;
+    text-decoration: none;
+    padding: 0.6rem 1rem;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+}
+
+nav ul li a:hover {
+    color: #ffffff;
+    background-color: #2d2d2d;
+}
+
+nav ul li a.active {
+    background-color: #ff2d55;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+/* Layout SPA Contenedor */
+.contenedor {
+    flex: 1;
+    padding: 2rem;
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.layout-principal {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 2rem;
+}
+
+/* Aislamiento de módulos SPA */
+.modulo-spa {
+    background-color: #1e1e1e;
+    border: 1px solid #2d2d2d;
+    border-radius: 12px;
+    padding: 2rem;
+    min-height: 500px;
+}
+
+.modulo-spa h2 {
+    color: #ffffff;
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+/* Panel Lateral (Aside) */
+.columna-lateral {
+    background-color: #1e1e1e;
+    border: 1px solid #2d2d2d;
+    border-radius: 12px;
+    padding: 1.5rem;
+    height: fit-content;
+}
+
+.columna-lateral h3 {
+    color: #ffffff;
+    font-size: 1.15rem;
+    margin-bottom: 1rem;
+}
+
+.small-info {
+    font-size: 0.85rem;
+    color: #b3b3b3;
+    margin-bottom: 0.6rem;
+}
+
+.divisor-lateral {
+    border: 0;
+    border-top: 1px solid #2d2d2d;
+    margin: 1rem 0;
+}
+
+.desc-tecnica {
+    font-size: 0.8rem;
+    color: #888888;
+    line-height: 1.4;
+}
+
+/* Componentes de Interfaz */
+.banner-bienvenida {
+    background: linear-gradient(135deg, #2c1a21 0%, #1a1a1a 100%);
+    border-left: 4px solid #ff2d55;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+
+.banner-bienvenida h1 {
+    color: #ffffff;
+    font-size: 1.8rem;
+    margin-bottom: 0.4rem;
+}
+
+.tarjeta-resumen {
+    background-color: #252525;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+
+.text-accent {
+    color: #ff2d55 !important;
+}
+
+/* Grid de Inicio */
+.grid-opciones-inicio {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.tarjeta-opcion-inicio {
+    background-color: #252525;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.tarjeta-opcion-inicio:hover {
+    transform: translateY(-3px);
+    border-color: #ff2d55;
+}
+
+.icono-modulo {
+    font-size: 2rem;
+    color: #ff2d55;
+    display: block;
+    margin-bottom: 0.8rem;
+}
+
+/* Muro de Bloqueo (Acceso Restringido) */
+.tarjeta-bloqueo {
+    background-color: #1a1a1a;
+    border: 2px dashed #333333;
+    border-radius: 8px;
+    padding: 3rem 1.5rem;
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.tarjeta-bloqueo h4 {
+    color: #ffffff;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+}
+
+.tarjeta-bloqueo p {
+    color: #aaaaaa;
+    max-width: 400px;
+    margin: 0 auto;
+    font-size: 0.95rem;
+}
+
+/* Estado de Éxito - Palomita Verde */
+.icono-exito-verde {
+    color: #28a745 !important;
+    font-size: 3.5rem;
+    display: block;
+    margin: 0 auto 1rem auto;
+    text-align: center;
+}
+
+/* Tablas de Datos */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 0.85rem 1rem;
+    text-align: left;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #2d2d2d;
+}
+
+th {
+    background-color: #252525;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+tr:hover td {
+    background-color: #222222;
+}
+
+.enlace-detalle {
+    color: #ff2d55;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.enlace-detalle:hover {
+    text-decoration: underline;
+}
+
+/* Formularios y Controles */
+.campo-formulario label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-size: 0.9rem;
+    color: #b3b3b3;
+}
+
+.input-control {
+    width: 100%;
+    background-color: #1a1a1a;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    padding: 0.65rem 0.8rem;
+    color: #ffffff;
+    font-size: 0.95rem;
+}
+
+.input-control:focus {
+    outline: none;
+    border-color: #ff2d55;
+}
+
+.btn {
+    background-color: #2d2d2d;
+    color: #ffffff;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: #3d3d3d;
+}
+
+.btn-accent {
+    background-color: #ff2d55;
+}
+
+.btn-accent:hover {
+    background-color: #e02447;
+}
+
+.btn-logout {
+    background-color: #dc3545;
+    margin-top: 0.5rem;
+}
+
+.btn-logout:hover {
+    background-color: #bd2130;
+}
+
+.btn-fav-marcar {
+    background: none;
+    border: none;
+    color: #888888;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.btn-fav-marcar.marcado {
+    color: #ff2d55;
+}
+
+.text-alerta {
+    color: #dc3545;
+}
+
+/* Listas de Artistas */
+.cuadros-lista {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.columna-lista {
+    background-color: #1a1a1a;
+    border: 1px solid #2d2d2d;
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+
+.columna-lista h3 {
+    font-size: 1.1rem;
+    color: #ffffff;
+    border-bottom: 1px solid #2d2d2d;
+    padding-bottom: 0.5rem;
+}
+
+.columna-lista ul {
+    list-style: none;
+    margin-top: 0.8rem;
+}
+
+.columna-lista ul li {
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #252525;
+    font-size: 0.95rem;
+}
+
+/* Footer */
+footer {
+    background-color: #1e1e1e;
+    border-top: 1px solid #2d2d2d;
+    padding: 1.5rem 2rem;
+    text-align: center;
+    margin-top: auto;
+    font-size: 0.85rem;
+    color: #888888;
+}
+/* ==========================================================================
+   Media Queries para Diseño Responsivo (Requerimiento 9)
+   ========================================================================== */
+@media (max-width: 992px) {
+    .layout-principal {
+        grid-template-columns: 1fr; /* La columna lateral pasa abajo en tabletas */
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+    
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.3rem;
+    }
+    
+    nav ul li a {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.85rem;
+    }
+    
+    .modulo-spa {
+        padding: 1.25rem;
+    }
+    
+    .cuadros-lista {
+        grid-template-columns: 1fr; /* Listas de artistas se apilan en celulares */
+    }
+}

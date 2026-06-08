@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE BIBLIOTECA [
+    <!ELEMENT BIBLIOTECA (DISCO+)>
+    <!ELEMENT DISCO (TIPO, TITULO, ARTISTA, AÑO, PAIS, DISCOGRAFIA, PISTAS, PRECIO)>
+    <!ATTLIST DISCO id ID #REQUIRED>
+    <!ELEMENT TIPO (#PCDATA)>
+    <!ELEMENT TITULO (#PCDATA)>
+    <!ELEMENT ARTISTA (#PCDATA)>
+    <!ELEMENT AÑO (#PCDATA)>
+    <!ELEMENT PAIS (#PCDATA)>
+    <!ELEMENT DISCOGRAFIA (#PCDATA)>
+    <!ELEMENT PISTAS (#PCDATA)>
+    <!ELEMENT PRECIO (#PCDATA)>
+]>
+<BIBLIOTECA>
+    <DISCO id="d1">
+        <TIPO>Album</TIPO>
+        <TITULO>Random Access Memories</TITULO>
+        <ARTISTA>Daft Punk</ARTISTA>
+        <AÑO>2013</AÑO>
+        <PAIS>Francia</PAIS>
+        <DISCOGRAFIA>Columbia Records</DISCOGRAFIA>
+        <PISTAS>13</PISTAS>
+        <PRECIO>350.00</PRECIO>
+    </DISCO>
+    <DISCO id="d2">
+        <TIPO>Sencillo</TIPO>
+        <TITULO>Manos de anillos</TITULO>
+        <ARTISTA>Simpson Ahuevo</ARTISTA>
+        <AÑO>2010</AÑO>
+        <PAIS>Mexico</PAIS>
+        <DISCOGRAFIA>More Juice Records</DISCOGRAFIA>
+        <PISTAS>1</PISTAS>
+        <PRECIO>25.00</PRECIO>
+    </DISCO>
+    <DISCO id="d3">
+        <TIPO>Sencillo</TIPO>
+        <TITULO>Blinding Lights</TITULO>
+        <ARTISTA>The Weeknd</ARTISTA>
+        <AÑO>2019</AÑO>
+        <PAIS>Canada</PAIS>
+        <DISCOGRAFIA>XO / Republic</DISCOGRAFIA>
+        <PISTAS>1</PISTAS>
+        <PRECIO>25.00</PRECIO>
+    </DISCO>
+    <DISCO id="d4">
+        <TIPO>Album</TIPO>
+        <TITULO>After Hours</TITULO>
+        <ARTISTA>The Weeknd</ARTISTA>
+        <AÑO>2020</AÑO>
+        <PAIS>Canada</PAIS>
+        <DISCOGRAFIA>XO / Republic</DISCOGRAFIA>
+        <PISTAS>14</PISTAS>
+        <PRECIO>299.00</PRECIO>
+    </DISCO>
+    <DISCO id="d5">
+        <TIPO>Album</TIPO>
+        <TITULO>OMAKASE</TITULO>
+        <ARTISTA>Alvaro Diaz</ARTISTA>
+        <AÑO>2026</AÑO>
+        <PAIS>Puerto Rico</PAIS>
+        <DISCOGRAFIA>Universal Music Latino</DISCOGRAFIA>
+        <PISTAS>16</PISTAS>
+        <PRECIO>199.00</PRECIO>
+    </DISCO>
+</BIBLIOTECA>
